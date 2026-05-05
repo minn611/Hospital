@@ -1,0 +1,82 @@
+body {
+    background-color: #f8f9fa;
+}
+
+/* Trang đăng nhập */
+.login-container {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    padding: 2rem;
+    width: 100%;
+    max-width: 900px;
+}
+
+.login-left {
+    padding: 2rem;
+}
+
+.login-right {
+    background-color: #f8f9fa;
+    padding: 2rem;
+    border-radius: 0 10px 10px 0;
+}
+
+.system-name {
+    color: #0d6efd;
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.school-name {
+    color: #6c757d;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.form-control {
+    padding: 0.75rem 1rem;
+    border-radius: 5px;
+}
+
+.btn-login {
+    padding: 0.75rem 2rem;
+    font-weight: 500;
+}
+
+/* Trang chủ */
+.welcome-section {
+    padding: 4rem 0;
+    text-align: center;
+    background: linear-gradient(135deg, #0d6efd 0%, #0099ff 100%);
+    color: white;
+    margin-bottom: 2rem;
+}
+
+.feature-card {
+    background: white;
+    border-radius: 10px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    transition: transform 0.3s;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 2rem;
+    color: #0d6efd;
+    margin-bottom: 1rem;
+}
